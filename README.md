@@ -153,7 +153,7 @@ python tools/run_control_validation.py --game builds/windows/RMPrecisionLab.exe 
 
 ## 许可证
 
-项目代码与原创地图为 MIT；外部模型按各自许可证分发，参见 [ASSET_MANIFEST.md](ASSET_MANIFEST.md)。地图材质为 ambientCG CC0；字体为 Noto Sans SC / SIL OFL 1.1。Godot 声明见 `THIRD_PARTY_NOTICES.md`。新增素材支出为 0 元。
+当前项目原创代码与原创地图采用 [MITNC 1.1](LICENSE)。此前按 MIT 发布的版本仍适用其原许可证。外部模型按各自许可证分发，参见 [ASSET_MANIFEST.md](ASSET_MANIFEST.md)。地图材质为 ambientCG CC0；字体为 Noto Sans SC / SIL OFL 1.1。Godot 声明见 `THIRD_PARTY_NOTICES.md`。新增素材支出为 0 元。
 
 
 ## 箱阵考核规则与复现
