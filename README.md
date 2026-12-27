@@ -205,7 +205,7 @@ python tools/package_release.py
 
 枪声采用有限频带的爆裂起音、低频枪口冲击、短早期反射与机械收尾，避免上一版过强的高频白噪声；脚步保留低沉触地声并加入鞋底二次接触；换弹增强金属卡扣与机件回位。命中取消电子音，改为头部与身体不同的短冲击声。暂停、时间同步、音量、射击散布随机数和战斗规则保持原流程。
 
-生成：`python tools/prepare_combat_audio.py` 与 `python tools/prepare_reload_audio.py`。原声音频未使用；所有新增音源沿用项目 MIT 许可。试听 `media/cs2-audio/sound-showcase.wav`，顺序及时间点见同目录 `showcase-order.json`。以本节为最新音效规格；旧节保留修改历史。
+生成：`python tools/prepare_combat_audio.py` 与 `python tools/prepare_reload_audio.py`。原声音频未使用；项目原创音源采用 [MITNC 1.1](LICENSE)，此前发布版本的 MIT 授权不变。试听 `media/cs2-audio/sound-showcase.wav`，顺序及时间点见同目录 `showcase-order.json`。以本节为最新音效规格；旧节保留修改历史。
 
 
 专家 bot 验证入口：`-- --bot-checks --capture-dir=<目录>`；`--bot-quick` 仅运行定点检查。对照测试使用固定种子的旧版控制器，每类目标新旧各 30 局，8 秒未击杀记为截断值；测试代码不会出现在正常 HUD 或网络协议中。
