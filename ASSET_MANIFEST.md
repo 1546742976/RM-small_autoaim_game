@@ -48,7 +48,7 @@ CC BY 署名：**“Desert Eagle” by ELIZION, licensed under CC BY 4.0. “fps
 
 - nlohmann/json **3.11.3**，作者 Niels Lohmann，MIT；[官方源码](https://github.com/nlohmann/json/tree/v3.11.3)。未修改单头文件，随 `sdk/cpp/third_party/nlohmann/` 分发源码及 `LICENSE.MIT`。`json.hpp` SHA256 为 `9bea4c8066ef4a1c206b2be5a36302f8926f7fdc6087af5d20b417d0cf103ea6`。
 - OpenCV **4.x**，OpenCV 团队，Apache-2.0；[官方许可](https://github.com/opencv/opencv/blob/4.10.0/LICENSE)。仅由 C++ 图像示例使用，Ubuntu 通过系统软件包提供；Godot 游戏不依赖 OpenCV。本地验证使用的具体构建版本记录于验证报告，不把外部系统依赖打进游戏 EXE。
-- C++ SDK、协议实现及示例为本项目代码，适用根目录 MIT 许可证。本轮不新增收费服务或付费素材。
+- C++ SDK、协议实现及示例中的原创代码适用 [MITNC 1.1](sdk/cpp/LICENSE)；第三方依赖维持各自的许可证。本轮不新增收费服务或付费素材。
 
 ## 箱阵考核资产
 
