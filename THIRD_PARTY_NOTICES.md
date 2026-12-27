@@ -1,6 +1,6 @@
 # Third-party notices
 
-This game bundles the Godot Engine and Noto Sans SC font. The game source has its own MIT license in LICENSE.
+This game bundles the Godot Engine and Noto Sans SC font. The current original game source and original C++ SDK are licensed under MITNC 1.1; see LICENSE and sdk/cpp/LICENSE, respectively. Previously distributed MIT versions and third-party licenses remain unchanged.
 
 Engine version: `4.7.2-stable (official)`.
 
